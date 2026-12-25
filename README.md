@@ -163,3 +163,11 @@ versioned (`"Schema": 1`) JSON output suitable for scripting.
 - `0` success
 - `1` usage error or unrecoverable failure
 - `2` partial failure (analyze/enroll with failed photos, eval baseline regression)
+
+## License
+
+Source code is licensed under the Business Source License 1.1 (BUSL-1.1) —
+see [LICENSE](LICENSE). Non-commercial use is free; each release converts to
+the MIT License four years after publication. Model files under `models/`
+are not covered by this license; they are third-party artifacts with their
+own terms and are not redistributed in this repository.
